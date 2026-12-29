@@ -1,0 +1,17 @@
+{
+ "name": "fus4_epnet",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.8536,
+ "chance": 0.0002,
+ "first10_loss": 2.66176,
+ "last10_loss": 0.76027,
+ "gpu_h": 0.109,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 10:58",
+ "notes": "EPNet (Huang et al. 2020): LI-Fusion with a learned gate per point at two image scales and a loss that ties the class score to the localisation quality; class AP [0.953, 0.822, 0.785]; with the image of another frame 0.0992; 10000 steps, batch 8; LiDAR only, same steps 0.8278 [0.935, 0.794, 0.754] (information, not part of the verdict); peak VRAM 2.4 GiB; seed 777"
+}
